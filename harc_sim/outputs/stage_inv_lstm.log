@@ -1,0 +1,11 @@
+== Ters model (bench) ==
+ESN ters val 7.82016534945405 kPa  (bench eğitim: 7.97751237492786 )
+== LSTM ters ==
+  LSTM-inv it 200 loss 0.001363 val 14.32 kPa 138s
+  LSTM-inv it 400 loss 0.000736 val 10.78 kPa 230s
+  LSTM-inv it 600 loss 0.000458 val 8.43 kPa 316s
+  LSTM-inv it 800 loss 0.000450 val 7.81 kPa 405s
+  LSTM-inv it 1000 loss 0.000329 val 7.55 kPa 491s
+  LSTM-inv it 1200 loss 0.000383 val 7.58 kPa 580s
+LSTM ters NumPy val 7.581733824030048
+TAMAM inv_lstm 992.9447185993195

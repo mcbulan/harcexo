@@ -1,0 +1,8 @@
+  LSTM tip1 it 200 loss 0.00082 val 1.178 Nm 87s
+  LSTM tip1 it 400 loss 0.00043 val 0.903 Nm 187s
+  LSTM tip1 it 600 loss 0.00025 val 0.640 Nm 272s
+  LSTM tip1 it 800 loss 0.00021 val 0.544 Nm 360s
+  LSTM tip1 it 1000 loss 0.00019 val 0.516 Nm 445s
+  LSTM tip1 it 1200 loss 0.00018 val 0.519 Nm 528s
+best_it 1000
+TAMAM lstm_pred 1 950.9374561309814

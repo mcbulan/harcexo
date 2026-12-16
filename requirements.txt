@@ -1,0 +1,12 @@
+# Versions verified in the author's analysis sandbox (Python 3.10.12)
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+matplotlib==3.9.2
+scikit-learn==1.5.2
+statsmodels==0.14.4
+# Not verified in the sandbox; install the version you use locally:
+mujoco==3.4.0       # main grid on macOS (author's pip freeze); sensitivity runs used 3.17.0
+# macOS pip freeze of the main runs also listed: numpy==2.4.6, pandas==3.1.2 (scipy, matplotlib, torch not listed there)
+imageio              # render_video.py only
+torch                # LSTM baseline stages only (stage_lstm_pred.py, stage_inv_lstm.py, train_baselines.py)
