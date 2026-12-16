@@ -1,9 +1,7 @@
-# HARC-Exo MuJoCo Simülasyon Paketi (v1)
+# HARC-Exo MuJoCo Sim. Pack  (v1)
 
-Yumuşak (PAM) aktüatörlü alt ekstremite exoskeleton için **Hysteresis-Aware Reservoir Controller (HARC-Exo)** simülasyonu.
-Kod identifier'ları İngilizce, açıklamalar Türkçe. Yalnızca simülasyon; gerçek donanım verisi yoktur.
 
-## Kurulum
+## Installation
 
 ```
 pip install mujoco numpy scipy pandas matplotlib imageio imageio-ffmpeg pillow tabulate
@@ -14,17 +12,17 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1       # çok işlemli koşularda
 ```
 Test edilen: Python 3.10, mujoco 3.3, NumPy 1.26. PyTorch gerekmez; ESN ve RLS NumPy ile yazılmıştır.
 
-## Çalıştırma sırası
+## Running Order
 
-| Adım | Komut | Çıktı |
+| Step | Command | Output |
 |---|---|---|
 | 1 | `python train.py` | `outputs/models.pkl` (ters rezervuar bench ön-eğitimi + tahminci; eğitim tohumları 100–115) |
-| 2 | `NPROC=4 python run_experiments.py` | `results_main.csv`, `results_drift.csv`, `series_seed0.npz` (kontrol noktalı; yarıda kesilirse kaldığı yerden sürer) |
+| 2 | `NPROC=4 python run_experiments.py` | `results_main.csv`, `results_drift.csv`, `series_seed0.npz` 
 | 3 | `python analyze.py` | `table_main_*.csv/md`, `stats_paired.csv`, `table_cost.csv`, `table_drift_summary.csv` |
 | 4 | `python make_figures.py` | `fig_drift.png`, `fig_tracking.png`, `fig_hysteresis.png`, `fig_ablation.png` |
 | 5 | `python render_video.py` (hızlı test: `python render_video.py hizli`) | `outputs/render/*.mp4`, `*.png` |
 
-Test tohumları 0–9 (drift taraması 0–4); eğitim tohumlarından ayrıdır.
+Test seeds 0–9 (drift search 0–4); training seeds are sepeate.
 
 ## Dosyalar
 
